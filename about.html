@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Alisha Sen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────────────── -->
+<nav id="mainNav">
+  <a href="home.html" class="nav-logo">Alisha Sen</a>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+    <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html">Home</a>
+  <a href="about.html" class="active">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── PAGE HERO ─────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container reveal">
+    <div class="section-eyebrow" style="justify-content:center">Get To Know Me</div>
+    <h1 class="page-hero-title">About Me</h1>
+    <p class="section-sub" style="margin:0 auto;text-align:center">A curious developer, an enthusiastic learner, and someone who genuinely loves the craft of building software.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="about-grid">
+
+    <!-- ── SIDEBAR ─────────────────────────────────────────── -->
+    <div class="about-portrait reveal">
+      <!-- Replace initials with your photo:
+           <div class="about-avatar"><img src="images/profile.jpg" alt="Alisha Sen"></div> -->
+      <div class="about-avatar"><img src="Assets/img/profile.jpg" alt="Alisha Sen"></div>
+      <div class="about-name">Alisha Sen</div>
+      <div class="about-role">Python · Django · Web Dev</div>
+
+      <!-- Edit each info row with your real details -->
+      <div class="info-row"><i class="fas fa-graduation-cap"></i> BSc CSIT — 5th Semester</div>
+      <div class="info-row"><i class="fas fa-university"></i> Prithvi Narayan Campus</div>
+      <div class="info-row"><i class="fas fa-map-marker-alt"></i> Nepal</div>
+      <div class="info-row"><i class="fas fa-envelope"></i> alishasen0307@gmail.com</div>
+      <div class="info-row"><i class="fab fa-github"></i> github.com/Alishasen</div>
+      <div class="info-row"><i class="fas fa-circle" style="color:var(--teal);font-size:.5rem"></i> Available for internships</div>
+    </div>
+
+    <!-- ── MAIN CONTENT ───────────────────────────────────── -->
+    <div class="about-content">
+
+      <!-- ABOUT TEXT — Edit this section -->
+      <div class="about-section reveal">
+        <div class="section-eyebrow">Who I Am</div>
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="about-text">I'm Alisha Sen, a 5th semester BSc CSIT student at Prithvi Narayan Campus with a genuine passion for backend web development using Python and Django. I approach every project with a focus on clean code, logical architecture, and delivering real value through technology.</p>
+        <p class="about-text">My development journey has taken me through the full web stack — from crafting responsive frontends with HTML, CSS, JavaScript, and Bootstrap, to building robust server-side applications with Django and managing relational data in MySQL. I design interfaces in Figma and manage code collaboratively with Git and GitHub.</p>
+        <p class="about-text">I'm actively looking for internship opportunities where I can apply my skills to real-world problems, learn from experienced developers, and contribute to a team that cares about quality software.</p>
+      </div>
+
+      <!-- EDUCATION — Edit degree, university, semester, tags -->
+      <div class="about-section reveal">
+        <div class="section-eyebrow">Academic Background</div>
+        <h2 class="section-title">Education</h2>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <div class="edu-degree">Bachelor of Science in Computer Science & Information Technology</div>
+            <div class="edu-uni">Prithvi Narayan Campus, Pokhara</div>
+            <div class="edu-meta">Currently enrolled · 5th Semester · Tribhuvan University</div>            
+          </div>
+        </div>
+       <div class="edu-card" style="margin-top:20px;">
+        <div class="edu-icon">
+            <i class="fas fa-school"></i>
+        </div>
+        <div>
+            <div class="edu-degree">Higher Secondary Education (+2 Science)</div>
+            <div class="edu-uni">Kathmandu Bernhardt College</div>
+        </div>
+       </div>
+       <div class="edu-card" style="margin-top:20px;">
+        <div class="edu-icon">
+            <i class="fas fa-book"></i>
+        </div>
+        <div>
+            <div class="edu-degree">Secondary Education Examination (SEE)</div>
+            <div class="edu-uni">Bhu Pu Sainik Rising School</div>
+        </div>
+       </div>
+
+      </div>
+
+      <!-- SKILLS — Add/remove skill-pill items as needed -->
+      <div class="about-section reveal">
+        <div class="section-eyebrow">Capabilities</div>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-cats">
+          <div class="skill-cat">
+            <div class="skill-cat-title"><i class="fas fa-code"></i> Programming Languages</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">JavaScript</span>
+              <!-- <span class="skill-pill">SQL</span> -->
+              <!-- Add more here -->
+            </div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title"><i class="fas fa-globe"></i> Web Development</div>
+            <div class="skill-pills">
+              <!-- <span class="skill-pill">Django</span> -->
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">Bootstrap</span>>
+            </div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title"><i class="fas fa-database"></i> Databases</div>
+            <div class="skill-pills">
+              <span class="skill-pill">MySQL</span>
+              <!-- <span class="skill-pill">SQLite</span> -->
+              <!-- <span class="skill-pill">Django ORM</span> -->
+            </div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title"><i class="fas fa-tools"></i> Tools & Technologies</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    </div><!-- end about-content -->
+  </div><!-- end about-grid -->
+</div><!-- end container -->
+
+<!-- ── FOOTER ─────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Alisha Sen</span>
+      <span class="footer-copy">© 2025 · Built with care in Nepal 🇳🇵</span>
+      <div class="footer-links">
+        <a href="https://github.com/Alishasen" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:alishasen0307@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/alisha-s-6587a032b" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="Assets/js/script.js"></script>
+</body>
+</html>

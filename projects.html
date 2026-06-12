@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Alisha Sen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────────────── -->
+<nav id="mainNav">
+  <a href="home.html" class="nav-logo">Alisha Sen</a>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+    <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html" class="active">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── PAGE HERO ─────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container reveal">
+    <div class="section-eyebrow" style="justify-content:center">What I've Built</div>
+    <h1 class="page-hero-title">My Projects</h1>
+    <p class="section-sub" style="margin:0 auto;text-align:center">A showcase of my creative and technical work, featuring Figma UI designs, website templates, graphic design projects, and other projects developed during my BSc CSIT studies.</p>
+  </div>
+</div>
+
+<div class="projects-grid">
+
+  <!-- Project 1 -->
+  <div class="project-card">
+    <img src="Assets/img/project.png" alt="Book App UI">
+
+    <div class="project-content">
+      <h3>Book Recommendation App UI</h3>
+      <p>Mobile app UI designed in Figma.</p>
+
+      <a href="https://www.figma.com/design/rBePP5nKtvrBL0MdV6H9J2/Book-Recco?node-id=0-1&t=mYw4jqEhBjNMh06z-1" target="_blank" class="btn btn-sm">
+        View Design
+      </a>
+    </div>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="project-card">
+    <img src="Assets/img/template.png" alt="Web Template">
+
+    <div class="project-content">
+      <h3>Landing Page Template</h3>
+      <p>Responsive website template created using HTML and CSS.</p>
+    </div>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="project-card">
+    <img src="Assets/img/project1.png" alt="Poster Design">
+
+    <div class="project-content">
+      <h3>Vogue magazine Design</h3>
+      <p>Promotional poster created for a college event.</p>
+    </div>
+  </div>
+
+  <!-- Project 4 -->
+  <div class="project-card">
+    <img src="Assets/img/project2.png" alt="Social Media Design">
+
+    <div class="project-content">
+      <h3>cafe menu Graphics</h3>
+      <p>Creative social media post designs.</p>
+    </div>
+  </div>
+
+</div>
+<!-- ── CTA ────────────────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container reveal" style="text-align:center">
+    <div class="section-eyebrow" style="justify-content:center">More Work</div>
+    <h2 class="section-title">Explore more on GitHub</h2>
+    <p class="section-sub" style="margin:0 auto">These are just the highlights. My GitHub has more experiments, coursework, and work-in-progress repos.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px">
+      <a href="https://github.com/Alishasen" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> Visit My GitHub</a>
+      <a href="contact.html" class="btn btn-outline"><i class="fas fa-envelope"></i> Hire Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Alisha Sen</span>
+      <span class="footer-copy">© 2025 · Built with care in Nepal 🇳🇵</span>
+      <div class="footer-links">
+        <a href="https://github.com/Alishasen" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:alishasen0307@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<script src="Assets/js/script.js"></script>
+</body>
+</html>

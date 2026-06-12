@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Alisha Sen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────────────── -->
+<nav id="mainNav">
+  <a href="home.html" class="nav-logo">Alisha Sen</a>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+    <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html" class="active">Contact</a>
+</div>
+
+<!-- ── PAGE HERO ─────────────────────────────────────────────── -->
+<div class="page-hero page-hero-teal">
+  <div class="container reveal">
+    <div class="section-eyebrow" style="justify-content:center">Reach Out</div>
+    <h1 class="page-hero-title">Let's Connect</h1>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Internship enquiries, collaboration ideas, or just a friendly hello — I'm always happy to hear from you.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="contact-layout">
+
+    <!-- ── INFO COLUMN ───────────────────────────────────── -->
+    <div class="contact-info-col reveal">
+
+      <!-- EDIT: Your contact details -->
+      <div class="contact-card">
+        <div class="contact-title">Contact Information</div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-val">alishasen0307@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+          <div>
+            <div class="contact-item-label">GitHub</div>
+            <div class="contact-item-val">github.com/Alishasen</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fab fa-linkedin"></i></div>
+          <div>
+            <div class="contact-item-label">LinkedIn</div>
+            <!-- EDIT: Your LinkedIn URL and display name -->
+            <div class="contact-item-val">Alisha Sen</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-val">Nepal 🇳🇵</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EDIT: Social links -->
+      <div class="contact-card">
+        <div class="contact-title">Find Me Online</div>
+        <div class="social-links">
+          <a href="https://github.com/Alishasen" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="mailto:alishasen0307@gmail.com" class="social-btn"><i class="fas fa-envelope"></i> Email</a>
+          <!-- Add more social buttons here if needed -->
+        </div>
+      </div>
+
+      <div class="contact-card contact-card-highlight">
+        <div style="font-size:1.5rem;margin-bottom:12px">💼</div>
+        <div style="font-family:'Sora',sans-serif;font-weight:600;margin-bottom:8px">Open to Opportunities</div>
+        <div style="font-size:.85rem;color:var(--text2);line-height:1.65">I'm actively seeking internship positions in Python/Django development, web development, or software engineering. Let's talk!</div>
+      </div>
+
+    </div>
+
+    <!-- ── FORM COLUMN ───────────────────────────────────── -->
+    <div class="contact-form-col reveal">
+      <div class="form-card">
+        <h2 class="form-title">Send a Message</h2>
+        <p class="form-sub">Fill out the form and I'll get back to you within 24 hours.</p>
+
+        <!--
+          TO CONNECT THIS FORM TO A REAL BACKEND:
+          Option 1 (easiest): Use Formspree — sign up at formspree.io,
+          create a form, and replace the form tag with:
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+          Option 2: Connect to your Django backend using fetch/AJAX.
+        -->
+        <div id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-input" id="fname" placeholder="Jane Smith">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-input" id="femail" placeholder="jane@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-input" id="fsubject" placeholder="Internship opportunity / Collaboration / General enquiry">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" id="fmessage" placeholder="Hi Alisha, I'd love to connect about..."></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitForm()">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i>
+          Thanks for reaching out! I'll reply to your message soon.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Alisha Sen</span>
+      <span class="footer-copy">© 2025 · Built with care in Nepal 🇳🇵</span>
+      <div class="footer-links">
+        <a href="https://github.com/Alishasen" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:alishasen0307@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/alisha-s-6587a032b" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="Assets/js/script.js"></script>
+</body>
+</html>

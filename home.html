@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alisha Sen — Python & Django Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="Assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
+  <nav id="mainNav">
+    <a href="home.html" class="nav-logo">Alisha Sen</a>
+    <div class="nav-links">
+      <a href="home.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="home.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ── HERO ──────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="dot-bg"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <div class="hero-status"><span class="dot"></span> Open to internships & opportunities</div>
+          <h1 class="hero-title">Hi, I'm <span>Alisha Sen</span></h1>
+          <p class="hero-role">BSc CSIT Student </p>
+          <p class="hero-desc">I'm an aspiring web developer currently learning Python and Django. I enjoy creating
+            clean and functional
+            websites while continuously improving my programming and design skills.</p>
+          <div class="hero-btns">
+            <!-- <a href="#" class="btn btn-primary" onclick="downloadCV()"><i class="fas fa-download"></i> Download CV</a> -->
+            <a href="contact.html" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+          </div>
+          <!-- <div class="hero-stats">
+          <div><div class="stat-num">5th</div><div class="stat-label">Semester</div></div>
+          <div><div class="stat-num">10</div><div class="stat-label">Skills Acquired</div></div>
+          <div><div class="stat-num">3+</div><div class="stat-label">Projects Built</div></div>
+        </div> -->
+        </div>
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+           <img src="Assets/img/profile.jpg" alt="Alisha Sen" class="profile-img">
+            <div class="profile-name">Alisha Sen</div>
+            <div class="profile-title">python_django_dev.py</div>
+            <div class="profile-tags">
+              <span class="badge">Python</span>
+              <span class="badge badge-teal">Django</span>
+              <span class="badge badge-neutral">BSc CSIT</span>
+            </div>
+            <div class="profile-location"><i class="fas fa-map-marker-alt" style="color:var(--accent)"></i> Nepal</div>
+            <div class="code-snippet">
+              <div class="code-comment"># developer profile</div>
+              <div><span class="code-key">name</span> = <span class="code-val">"Alisha Sen"</span></div>
+              <div><span class="code-key">role</span> = <span class="code-val">"Django Dev"</span></div>
+              <div><span class="code-key">status</span> = <span class="code-val">"available"</span></div>
+              <div><span class="code-key">campus</span> = <span class="code-val">"PNC"</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS PREVIEW ─────────────────────────────────────────── -->
+  <section class="skills-preview">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">Technical Arsenal</div>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <!-- <p class="section-sub">A focused stack covering frontend, backend, database, and tooling — built through real project work.</p> -->
+      </div>
+      <div class="skills-grid">
+        <div class="skill-chip reveal"><i class="fab fa-python ic-python"></i>Python</div>
+        <div class="skill-chip reveal"><i class="fab fa-html5 ic-html"></i>HTML5</div>
+        <div class="skill-chip reveal"><i class="fab fa-css3-alt ic-css"></i>CSS3</div>
+        <div class="skill-chip reveal"><i class="fab fa-js ic-js"></i>JavaScript</div>
+        <div class="skill-chip reveal"><i class="fab fa-bootstrap ic-bootstrap"></i>Bootstrap</div>
+        <div class="skill-chip reveal"><i class="fas fa-database ic-mysql"></i>MySQL</div>
+        <div class="skill-chip reveal"><i class="fab fa-git-alt ic-git"></i>Git</div>
+        <div class="skill-chip reveal"><i class="fab fa-github ic-github"></i>GitHub</div>
+        <div class="skill-chip reveal"><i class="fab fa-figma ic-figma"></i>Figma</div>
+        <div class="skill-chip reveal"><i class="fas fa-server ic-django"></i>Django</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+ 
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Alisha Sen</span>
+        <span class="footer-copy">© 2025 · Built with care in Nepal 🇳🇵</span>
+        <div class="footer-links">
+          <a href="https://github.com/Alishasen" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:alishasen0307@gmail.com"><i class="fas fa-envelope"></i></a>
+          <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="Assets/js/script.js"></script>
+</body>
+
+</html>
